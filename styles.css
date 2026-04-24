@@ -1,0 +1,82 @@
+.historia{
+    background-color: rgb(25, 6, 38);
+    border: 1px solid black;
+    padding: 15px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.opciones{
+    background-color: rgb(28, 15, 50);
+    border: 1px solid black;
+    padding: 15px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.opcionesmar{
+     background-color: rgb(39, 6, 122);
+    border: 1px solid black;
+    padding: 15px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.body{
+    background-color: rgb(41, 22, 86);
+    text-align: center;
+}
+.oceano{
+    background-color: rgb(24, 33, 99);
+    border: 1px solid black;
+    padding: 15px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.espacio{
+    background-color: rgb(54, 11, 78);
+    border: 1px solid black;
+    padding: 15px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+.links{
+    background-color: rgb(63, 1, 11);
+    border: 1px solid black;
+    padding: 5px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
